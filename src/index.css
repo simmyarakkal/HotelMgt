@@ -1,0 +1,23 @@
+@import "tailwindcss";
+*{
+   font-family: "Oswald", sans-serif;
+}
+@keyframes scrollImages {
+
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+
+}
+
+.animate-scroll{
+
+  width:max-content;
+
+  animation: scrollImages 20s linear infinite;
+
+}
