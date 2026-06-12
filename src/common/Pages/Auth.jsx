@@ -188,7 +188,7 @@ function Auth({ register }) {
               <label className="block text-gray-600 mb-1">Address</label>
               <textarea rows={3}
                 type="text"
-                placeholder="Enter your email" value={userData.address} onChange={(e) => setUserData({ ...userData, address: e.target.value })}
+                placeholder="Enter your address" value={userData.address} onChange={(e) => setUserData({ ...userData, address: e.target.value })}
                 className="w-full border p-2 rounded focus:ring-2 focus:ring-blue-400 outline-none"
               />
             </div>}
